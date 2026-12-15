@@ -1,0 +1,1120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桃花族国产论坛_国产影视交流社区_影迷讨论与资源推荐</title>
+<meta name="description" content="桃花族国产论坛是面向影迷的中文交流社区，提供国产影视剧情解析、观众讨论、角与导演动态及相关资源入口，内容真实可信、更新及时。">
+<meta name="keywords" content="桃花族国产论坛,国产论坛,影视交流社区,国产剧讨论,影迷论坛">
+<meta name="author" content="桃花族国产论坛">
+<link rel="canonical" href="https://www.taohuazu.example/">
+<meta property="og:title" content="桃花族国产论坛_国产影视交流社区">
+<meta property="og:description" content="国产影视剧情解析、观众讨论与创作者动态，尽在桃花族国产论坛。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2415f;
+  --brand-dark:#8e2545;
+  --brand-soft:#fbe8ee;
+  --accent:#2f6f6b;
+  --accent-soft:#e3f1ef;
+  --ink:#241a20;
+  --ink-2:#4a3b43;
+  --muted:#7a6a72;
+  --line:#e8dde2;
+  --bg:#fbf7f8;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(112,32,60,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#fff;
+  font-size:.85rem;
+  padding:.5rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.topbar a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.05em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo-badge{
+  width:34px;height:34px;border-radius:11px;
+  background:radial-gradient(circle at 30% 30%,#ff8fab,var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(194,65,95,.35);
+}
+nav.primary{margin-left:auto}
+nav.primary ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.primary a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-size:.93rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.primary a:hover,nav.primary a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+nav.primary a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.45rem .8rem;border-radius:10px;font-size:.9rem;cursor:pointer;
+}
+.search-form{display:flex;gap:.4rem;align-items:center}
+.search-form input{
+  width:min(200px,42vw);padding:.5rem .8rem;border:1px solid var(--line);
+  border-radius:999px;background:#fff;color:var(--ink);font-size:.9rem;
+}
+.search-form input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.search-form button{
+  border:0;background:var(--accent);color:#fff;padding:.5rem .95rem;
+  border-radius:999px;font-size:.88rem;cursor:pointer;transition:background .2s;
+}
+.search-form button:hover{background:#24524f}
+
+/* HERO */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 500px at 88% -10%,var(--brand-soft),transparent 60%),
+    radial-gradient(700px 400px at 0% 110%,var(--accent-soft),transparent 60%),
+    #fff;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(2rem,5vw,4rem) 0;
+}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);margin-bottom:.7rem}
+.hero h1 em{color:var(--brand);font-style:normal}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  padding:.65rem 1.25rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(194,65,95,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(194,65,95,.34);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-stat{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:16px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);border:1px solid var(--line);
+  font-size:.82rem;color:var(--ink-2);
+}
+.hero-stat strong{display:block;font-size:1.25rem;color:var(--brand-dark)}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.08em}
+.section-head p{color:var(--muted)}
+.alt-bg{background:linear-gradient(180deg,#fff,#fdf3f6)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;box-shadow:0 4px 14px rgba(112,32,60,.05);
+}
+.stat-card b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand-dark)}
+.stat-card span{font-size:.85rem;color:var(--muted)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 6px 18px rgba(112,32,60,.06);
+  display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px rgba(112,32,60,.14);border-color:#f0cdd8}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.04em;
+  color:var(--accent);background:var(--accent-soft);padding:.18rem .6rem;border-radius:999px;
+}
+.card h3{margin:0;font-size:1.05rem}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.card-foot{
+  display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;
+  border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted);
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.icon-btn.liked{background:#ffe8ef;border-color:var(--brand);color:var(--brand-dark)}
+
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.empty-tip{
+  display:none;grid-column:1/-1;text-align:center;color:var(--muted);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty-tip.show{display:block}
+
+/* 解析列表 */
+.article-list{display:grid;gap:1.1rem}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:start;
+  transition:box-shadow .2s,border-color .2s;
+}
+.article-item:hover{box-shadow:var(--shadow);border-color:#f0cdd8}
+.article-num{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#e06a86);color:#fff;font-weight:800;
+}
+.article-item h3{font-size:1.05rem;margin:0 0 .3rem}
+.article-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.article-meta{font-size:.8rem;color:var(--muted);margin-top:.5rem}
+
+/* 时间线 */
+.timeline{border-left:2px solid var(--brand-soft);padding-left:1.4rem;display:grid;gap:1.4rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.85rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #fff,0 0 0 6px var(--brand-soft);
+}
+.tl-item time{font-size:.8rem;font-weight:700;color:var(--accent)}
+.tl-item h3{font-size:1rem;margin:.2rem 0 .3rem}
+.tl-item p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.value-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.value-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.95rem;color:var(--ink-2)}
+.value-list li::before{
+  content:"◆";color:var(--brand);font-size:.7rem;line-height:2;flex:none;
+}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#d75d7c);
+  border-radius:26px;padding:clamp(1.8rem,4vw,3rem);color:#fff;
+  display:grid;grid-template-columns:1fr auto;gap:1.5rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin-bottom:.4rem}
+.subscribe p{color:#ffe3ec;margin:0;font-size:.95rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{
+  padding:.7rem 1rem;border-radius:999px;border:0;min-width:min(260px,70vw);
+  font-size:.92rem;
+}
+.sub-form input:focus{outline:3px solid #ffd0de}
+.sub-form button{
+  border:0;background:#fff;color:var(--brand-dark);font-weight:700;
+  padding:.7rem 1.4rem;border-radius:999px;cursor:pointer;transition:transform .18s;
+}
+.sub-form button:hover{transform:translateY(-2px)}
+
+/* 页脚 */
+footer.site-footer{background:#2a1a21;color:#d9c6cd;padding:clamp(2rem,4vw,3rem) 0 1.2rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.5rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#d9c6cd}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#a98d97;
+}
+
+/* 浮动按钮 */
+.fab{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;display:grid;gap:.6rem;
+}
+.fab button{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);transition:transform .18s,background .2s;
+}
+.fab button:hover{transform:translateY(-3px);background:var(--brand-soft)}
+.fab .top-btn{opacity:0;pointer-events:none;transition:opacity .25s}
+.fab .top-btn.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2a1a21;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(42,26,33,.55);z-index:90;
+  display:none;place-items:center;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+
+/* 动效 */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;margin-left:auto}
+  nav.primary{order:3;width:100%;margin-left:0;display:none}
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:.2rem;padding:.5rem 0}
+  nav.primary a{padding:.6rem .9rem;border-radius:12px}
+  .search-form{order:4;width:100%;margin-top:.4rem}
+  .search-form input{width:100%;flex:1}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .article-item{grid-template-columns:auto 1fr}
+  .article-item .article-foot{grid-column:1/-1}
+  .subscribe{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+  .topbar{font-size:.78rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"桃花族国产论坛",
+  "alternateName":"桃花族国产论坛",
+  "url":"https://www.taohuazu.example/",
+  "description":"桃花族国产论坛是面向影迷的中文交流社区，提供国产影视剧情解析、观众讨论、创作者动态及相关资源入口。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"桃花族国产论坛",
+    "url":"https://www.taohuazu.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.taohuazu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>桃花族国产论坛 · 影迷交流与剧情解析社区 · 2026年12月3日更新</span>
+    <span><a href="#subscribe">订阅每日剧讯</a></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="桃花族国产论坛首页">
+      <span class="logo-badge">桃</span>桃花族国产论坛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#topics">热门讨论</a></li>
+        <li><a href="#board">推荐专区</a></li>
+        <li><a href="#analysis">剧情解析</a></li>
+        <li><a href="#news">圈内动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-form" id="searchForm" role="search" aria-label="站内搜索">
+      <label class="sr-only" for="searchInput">搜索讨论内容</label>
+      <input id="searchInput" type="search" placeholder="搜索剧集、影评、话题…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">国产影视 · 影迷自留地</span>
+        <h1>桃花族国产论坛，<em>认真聊国产剧</em>的影迷社区</h1>
+        <p class="lead">从口碑黑马到年度大剧，桃花族国产论坛汇集剧情拆解、角色解读、拍摄幕后与观众真实反馈。我们相信好的讨论能让一部作品被看得更久，也让每一位影迷找到同频的伙伴。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">进入热门讨论</a>
+          <a class="btn btn-ghost" href="#board">浏览推荐专区</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70"
+             alt="桃花族国产论坛影迷在影院讨论国产影视作品" loading="eager" width="1000" height="750">
+        <div class="hero-stat">
+          <strong>86,400+</strong>
+          条影迷讨论内容
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section aria-label="社区数据概览" style="padding-top:0">
+    <div class="wrap stats">
+      <div class="stat-card reveal"><b>4,200+</b><span>国产剧集解析条目</span></div>
+      <div class="stat-card reveal"><b>380+</b><span>活跃讨论小组</span></div>
+      <div class="stat-card reveal"><b>27 万</b><span>每月回帖互动</span></div>
+      <div class="stat-card reveal"><b>9 年</b><span>持续运营时间</span></div>
+    </div>
+  </section>
+
+  <!-- 热门讨论 -->
+  <section id="topics" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">TRENDING</span>
+        <h2>热门讨论：影迷正在聊什么</h2>
+        <p>桃花族国产论坛的话题区每天都在更新。下面这些讨论来自不同年龄、不同偏好的观众，他们的观点经常能把一部剧的细节重新看一遍。</p>
+      </div>
+      <div class="grid grid-3" id="topicGrid">
+
+        <article class="card reveal" data-tags="悬疑 剧集">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70"
+               alt="银幕前的观众正在讨论国产悬疑剧剧情" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">悬疑剧集</span>
+            <h3>反转密度：近年国产悬疑剧的叙事分层</h3>
+            <p>从单线追凶到多视角交错，影迷们整理了一份反转设计清单，讨论哪些线索真正服务于人物，哪些只是为了制造惊讶。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="128">👍 <span>128</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="https://www.taohuazu.example/#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="都市 情感">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70"
+               alt="都市夜景下的国产都市情感剧观众留言场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">都市情感</span>
+            <h3>都市情感剧里，成年人为什么更爱沉默</h3>
+            <p>影迷在桃花族国产论坛里提出一个有趣的观察：近年的都市剧减少了大段台词，把情绪交给停顿与空镜，观众反而更愿意讨论。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="96">👍 <span>96</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="https://www.taohuazu.example/#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="古装 历史">
+          <img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?auto=format&fit=crop&w=700&q=70"
+               alt="古装影视剧场景与服饰细节讨论" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">古装历史</span>
+            <h3>服化道考据：古装剧里被忽略的十个细节</h3>
+            <p>从衣襟纹样到建筑比例，论坛的老成员用小图标出容易出戏的地方，也提醒观众别被"netflix 式滤镜"带偏审美。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="214">👍 <span>214</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="https://www.taohuazu.example/#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="纪录片 现实">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70"
+               alt="国产纪录片拍摄团队在自然环境中取景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>国产纪录片的小众突围：从选题到发行</h3>
+            <p>论坛整理了三部近期口碑纪录片的传播路径，讨论它们如何靠短视频切片获得第一波观众，又如何在长评里赢得尊重。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="77">👍 <span>77</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="https://www.taohuazu.example/#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="演员 演技">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70"
+               alt="演员在片场排练国产剧对白" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">演员演技</span>
+            <h3>论“松弛感”：一批中青年演员的表演转向</h3>
+            <p>桃花族国产论坛的影视小组把几位演员的片场花絮和最终成片对照，发现克制表演正在成为观众认可的新标准。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="152">👍 <span>152</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="https://www.taohuazu.example/#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="动画 国漫">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70"
+               alt="观众在讨论国产动画作品的画面风格" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">国产动画</span>
+            <h3>国漫审美进化：从技术炫技到风格自觉</h3>
+            <p>成员们把近三年国产动画的美术设定做成对比图，讨论水墨、工笔与赛博风格如何在同一舞台上并存。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="63">👍 <span>63</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="https://www.taohuazu.example/#topics">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的讨论，试试搜索「悬疑」「古装」或「纪录片」。</p>
+    </div>
+  </section>
+
+  <!-- 推荐专区（标签筛选） -->
+  <section id="board">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">CURATED BOARD</span>
+        <h2>推荐专区：按兴趣挑选你的观看清单</h2>
+        <p>桃花族国产论坛的编辑与资深影迷每周共同维护推荐专区。点击下方标签筛选，快速找到与你的口味相近的内容。</p>
+      </div>
+      <div class="filters" role="group" aria-label="推荐专区标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="都市">都市</button>
+        <button class="chip" data-filter="古装">古装</button>
+        <button class="chip" data-filter="纪录片">纪录片</button>
+        <button class="chip" data-filter="动画">动画</button>
+      </div>
+      <div class="grid grid-3" id="boardGrid">
+        <article class="card reveal" data-tags="悬疑">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70"
+               alt="国产悬疑剧推介卡片配图" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">悬疑</span>
+            <h3>《雾线》口碑复盘：小成本也能讲好县城故事</h3>
+            <p>没有大场面，靠人物关系与生活质感撑起悬疑。论坛成员整理了它的镜头语言与声音设计两条线索。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="188">👍 <span>188</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-tags="都市">
+          <img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&fit=crop&w=700&q=70"
+               alt="国产都市剧推荐卡片配图" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">都市</span>
+            <h3>《半城灯火》里的职场真实感从哪来</h3>
+            <p>道具、空间与对话节奏被称为“生活流三件套”。成员汇总了观众最容易共情的十个生活化场景。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="121">👍 <span>121</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-tags="古装">
+          <img src="https://images.unsplash.com/photo-1524169112253-80d5c1d6d2c9?auto=format&fit=crop&w=700&q=70"
+               alt="国产古装剧推荐卡片配图" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">古装</span>
+            <h3>《长安十二》之外：历史剧的新写法</h3>
+            <p>历史题材不一定要宏大叙述，论坛讨论了近几年以小人物视角切入历史剧的几种成功尝试。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="143">👍 <span>143</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-tags="纪录片">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70"
+               alt="国产纪录片推荐卡片配图，山地自然风光" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>《山那边》的四季拍摄手记与观众回声</h3>
+            <p>摄制组用两年时间等一场雨后云海，成员们把这张长线与成片效果放在一起对照，讨论“等待”的价值。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="58">👍 <span>58</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-tags="动画">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=700&q=70"
+               alt="国产动画推荐卡片配图，光影与色彩" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">动画</span>
+            <h3>《纸月》的色彩实验：低饱和也能讲故事</h3>
+            <p>一部给成年人看的国漫如何用克制色彩表达乡愁，论坛的美术爱好者给出了详细的帧级截图分析。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="92">👍 <span>92</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal" data-tags="悬疑 都市">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70"
+               alt="国产剧集混合类型推荐卡片配图，桌面剧本" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">类型混合</span>
+            <h3>当悬疑遇上都市：近年类型融合的得与失</h3>
+            <p>桃花族国产论坛的讨论贴指出，类型融合的关键不在元素多少，而在情绪主线能否始终清晰。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="104">👍 <span>104</span></button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="boardEmpty">该标签下暂无推荐内容，可切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <!-- 剧情解析 -->
+  <section id="analysis" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">DEEP DIVE</span>
+        <h2>剧情解析：把一部戏看深一点点</h2>
+        <p>解析不等于剧透，而是帮助观众看见结构、表演与光影之间的呼应。以下是桃花族国产论坛本周热度最高的几篇拆解。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item reveal">
+          <div class="article-num">01</div>
+          <div>
+            <h3>三幕之外：国产剧如何用“日常段落”调节情绪</h3>
+            <p>很多高分国产剧都会在中段插入看似闲笔的日常段落——一顿饭、一次散步、一场雨。它们并不推动情节，却决定了观众愿不愿意继续跟着人物走。论坛成员把十余部剧的这类段落剪辑成对照，发现它们往往出现在情绪高点之前，为之后的反转积蓄心理落差。</p>
+            <div class="article-meta">作者：南溪影话 · 阅读 1.2 万 · 讨论 314 条</div>
+          </div>
+          <div class="article-foot">
+            <button class="icon-btn like-btn" data-count="231">👍 <span>231</span></button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="article-item reveal">
+          <div class="article-num">02</div>
+          <div>
+            <h3>配角经济：为什么国产剧越来越会写“小人物”</h3>
+            <p>主角负责推进主线，配角负责撑住世界的真实感。论坛的讨论提到，近两年被反复截图传播的角色，很多都只出场十几分钟。他们的台词密度高、动机明确，一出场就让观众相信故事之外还有生活。这种“配角经济”正在改变编剧对群像的分配方式。</p>
+            <div class="article-meta">作者：林间有剧 · 阅读 9,860 · 讨论 208 条</div>
+          </div>
+          <div class="article-foot">
+            <button class="icon-btn like-btn" data-count="176">👍 <span>176</span></button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="article-item reveal">
+          <div class="article-num">03</div>
+          <div>
+            <h3>声音的叙事：环境音如何塑造国产剧的地域感</h3>
+            <p>从南方小巷的蝉鸣到北方院落的收音机声，声音设计正在成为地域年代感最省钱也最有效的工具。桃花族国产论坛的视听研究小组整理了一份“声音地图”，标注了不同地域剧集中反复出现的标志性声响，并讨论了过度依赖配乐可能带来的情绪单调问题。</p>
+            <div class="article-meta">作者：听风小组 · 阅读 7,420 · 讨论 156 条</div>
+          </div>
+          <div class="article-foot">
+            <button class="icon-btn like-btn" data-count="88">👍 <span>88</span></button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="article-item reveal">
+          <div class="article-num">04</div>
+          <div>
+            <h3>开放式结局为什么越来越被接受</h3>
+            <p>过去观众常要求“必须给个交代”，如今论坛投票显示超过六成成员愿意接受留白。讨论认为，这与社会节奏加快、观众对角色产生陪伴感有关：结局是否明确，反而不如人物是否被尊重重要。</p>
+            <div class="article-meta">作者：青柚旁观 · 阅读 6,130 · 讨论 142 条</div>
+          </div>
+          <div class="article-foot">
+            <button class="icon-btn like-btn" data-count="64">👍 <span>64</span></button>
+            <button class="icon-btn fav-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 圈内动态 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">NEWS &amp; NOTES</span>
+        <h2>圈内动态：近期值得留意的国产影视消息</h2>
+        <p>由桃花族国产论坛编辑部汇总的行业消息与创作动态，帮助你不错过开拍、定档与幕后分享。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>多部现实题材剧集进入后期，春季档竞争升温</h3>
+          <p>据论坛编辑部整理，今年冬季共有七部现实题材剧集完成粗剪，涵盖县城生活、医疗一线与青年创业三类主题，预计将在明年春季集中亮相。</p>
+        </div>
+        <div class="tl-item reveal">
+          <time datetime="2026-11-24">2026年11月24日</time>
+          <h3>国产动画长片公布新一轮创作计划</h3>
+          <p>数部国漫项目公布了美术风格测试片段，水墨与三维结合的做法获得不少讨论。论坛成员在对应贴文下汇总了各项目的团队背景与定档预期。</p>
+        </div>
+        <div class="tl-item reveal">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>剧集幕后花絮成为新的口碑入口</h3>
+          <p>越来越多的剧组在正片之外发布拍摄手记与调度讲解视频。桃花族国产论坛的讨论指出，这类内容能有效降低观看门槛，也帮助剧组获得更稳定的观众基础。</p>
+        </div>
+        <div class="tl-item reveal">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>地方影视扶持项目面向青年导演开放申报</h3>
+          <p>多地陆续启动面向青年导演的短片与长片扶持计划，论坛专门开设了信息汇总帖，方便创作者了解申报节点与题材偏好。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="alt-bg" id="about">
+    <div class="wrap about-grid">
+      <div class="reveal">
+        <span class="kicker" style="color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.08em">ABOUT US</span>
+        <h2>关于桃花族国产论坛</h2>
+        <p>桃花族国产论坛起源于一群影迷的日常聊天群。最初大家只是交换片单，后来有人开始写长评、有人整理幕后、有人做场景截图对比，讨论慢慢长成了一个有秩序的小社区。</p>
+        <p>我们希望这里保持三件事：讨论有依据、批评有分寸、交流有耐心。无论你是追剧很多年的老观众，还是刚开始关注国产影视的新手，都可以在这里找到愿意认真回应你的人。</p>
+        <ul class="value-list">
+          <li><strong>真实讨论：</strong>鼓励给出理由与例子，而不是简单的喜好判断。</li>
+          <li><strong>内容可查：</strong>重要结论会标注出处或原始片段，方便自行核对。</li>
+          <li><strong>友好的节奏：</strong>不追热点、不制造对立，让讨论经得起时间。</li>
+          <li><strong>保护创作者：</strong>尊重剧组与演员的劳动，反对剧透式传播与恶意揣测。</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=70"
+             alt="桃花族国产论坛成员在观影后交流国产影视剧心得" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于桃花族国产论坛的使用方式、内容规范与联系方式，先看这里通常能更快找到答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">桃花族国产论坛主要讨论什么内容？<span class="plus">+</span></button>
+          <div class="faq-a"><p>以国产影视作品为核心，涵盖剧集、纪录片、动画、网络电影等类型，内容包括剧情解析、角色讨论、幕后手记、观看清单与行业动态。所有内容围绕“看懂、聊透”展开，不提供未经授权的影视资源下载。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我可以发布自己的影评吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。论坛欢迎原创长评与短评，建议在标题中写明作品名称与讨论角度，正文避免过度剧透。发布前可先浏览对应作品的讨论帖，避免重复内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到感兴趣的话题？<span class="plus">+</span></button>
+          <div class="faq-a"><p>使用页面顶部的搜索框输入剧名或关键词，热门讨论会即时过滤；也可以在推荐专区通过标签筛选，或直接进入“热门讨论”与“剧情解析”两个板块按分类浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">评论区有哪些规范需要注意？<span class="plus">+</span></button>
+          <div class="faq-a"><p>请尊重他人观点，不以人身攻击代替讨论；讨论剧情时对未看过的观众保持基本提醒；不发布广告与无关链接。违反规范的评论会被折叠或删除。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何联系桃花族国产论坛？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以通过页脚的反馈邮箱与编辑部联系，说明你的问题或建议。内容纠错、版权沟通与活动合作都会有专人回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" style="padding-top:0">
+    <div class="wrap">
+      <div class="subscribe reveal">
+        <div>
+          <h2>订阅每日剧讯</h2>
+          <p>每周一封邮件，汇总桃花族国产论坛的热门讨论、剧情解析与开拍定档消息，不做广告，随手就能退订。</p>
+        </div>
+        <form class="sub-form" id="subForm">
+          <label class="sr-only" for="subEmail">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="填写你的邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>桃花族国产论坛</h4>
+        <p style="margin:0;color:#bda3ac">影迷自留地，认真聊国产剧。这里记录观众与作品之间的真实反馈，也整理创作过程中的点滴分工与思考。</p>
+      </div>
+      <div>
+        <h4>板块导航</h4>
+        <ul>
+          <li><a href="#topics">热门讨论</a></li>
+          <li><a href="#board">推荐专区</a></li>
+          <li><a href="#analysis">剧情解析</a></li>
+          <li><a href="#news">圈内动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅剧讯</a></li>
+          <li><a href="#about">关于社区</a></li>
+          <li><a href="#submit" id="submitLink">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>编辑部邮箱：editor@taohuazu.example</li>
+          <li>内容纠错：fix@taohuazu.example</li>
+          <li>工作时间：周一至周五 09:30–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 桃花族国产论坛 版权所有</span>
+      <span>关键词：桃花族国产论坛 · 国产影视交流社区 · 剧情解析</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab">
+  <button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">欢迎向桃花族国产论坛投稿。请在邮件中注明作品名称、你的署名与联系方式，正文控制在 800 字以上，附上你想讨论的具体片段或截图。编辑部会在三个工作日内回复。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">关闭</button>
+      <button class="btn btn-primary" id="modalCopy">复制邮箱</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.primary a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+
+  function updateActiveNav(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    if(!current) return;
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 480);
+    updateActiveNav();
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var num = parseInt(likeBtn.getAttribute('data-count') || '0', 10);
+      if(likeBtn.classList.contains('liked')){
+        num -= 1;
+        likeBtn.classList.remove('liked');
+        likeBtn.firstChild.textContent = '👍 ';
+      }else{
+        num += 1;
+        likeBtn.classList.add('liked');
+        likeBtn.firstChild.textContent = '❤ ';
+        showToast('已点赞，感谢你的支持');
+      }
+      likeBtn.setAttribute('data-count', num);
+      if(span) span.textContent = num;
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var url = copyBtn.getAttribute('data-url') || location.href;
+      var done = function(){ showToast('链接已复制到剪贴板'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ legacyCopy(url, done); });
+      }else{
+        legacyCopy(url, done);
+      }
+      return;
+    }
+  });
+
+  function legacyCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(err){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 搜索过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var topicGrid = document.getElementById('topicGrid');
+  var topicCards = Array.prototype.slice.call(topicGrid.querySelectorAll('.card'));
+  var emptyTip = document.getElementById('emptyTip');
+
+  function filterTopics(q){
+    q = (q || '').trim().toLowerCase();
+    var visible = 0;
+    topicCards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.getAttribute('data-tags') || '')).toLowerCase();
+      var match = !q || text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+    if(q) showToast(visible ? '找到 ' + visible + ' 条相关讨论' : '没有匹配的讨论');
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    filterTopics(searchInput.value);
+    document.getElementById('topics').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') filterTopics('');
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#board .chip'));
+  var boardCards = Array.prototype.slice.call(document.querySelectorAll('#boardGrid .card'));
+  var boardEmpty = document.getElementById('boardEmpty');
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      boardCards.forEach(function(card){
+        var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+        var show = f === 'all' || tags.indexOf(f) !== -1;
+        card.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      boardEmpty.classList.toggle('show', count === 0);
+    });
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var modalCopy = document.getElementById('modalCopy');
+  var submitLink = document.getElementById('submitLink');
+
+  function openModal(e){
+    if(e) e.preventDefault();
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  submitLink.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+  modalCopy.addEventListener('click', function(){
+    var mail = 'editor@taohuazu.example';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(function(){ showToast('投稿邮箱已复制'); })
+        .catch(function(){ legacyCopy(mail, function(){ showToast('投稿邮箱已复制'); }); });
+    }else{
+      legacyCopy(mail, function(){ showToast('投稿邮箱已复制'); });
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请填写正确的邮箱地址');
+      return;
+    }
+    subForm.reset();
+    showToast('订阅成功，下一封剧讯将发送到你的邮箱');
+  });
+
+  /* 滚动显现 */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+})();
+</script>
+</body>
+</html>
